@@ -1,0 +1,6 @@
+{
+  "name": "Database Chat Assistant",
+  "description": "A clean AI database chatbot interface connected to a live webhook backend with persistent chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
